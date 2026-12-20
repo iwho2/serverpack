@@ -5,7 +5,7 @@ side = "client"
 [download]
 url = "https://cdn.modrinth.com/data/aEK1KhsC/versions/OjC2XGPW/fullbrightnesstoggle-1.21.1-5.1.jar"
 hash-format = "sha512"
-hash = "8b706d9ef6b5172e8f5ae89799c23ffcfffbfa6c14bb90622e5ae9136662120268718fbd22b12355c2a5aa0a1a214d40d5a7938d4b44fc5e31b968624cd123c4"
+hash = "f73070aea37f56427afd4e1aa949cb1d3733c13cff1babf811c1f5d03c7c1b2f"
 
 [update]
 [update.modrinth]
