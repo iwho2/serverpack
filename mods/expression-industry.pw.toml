@@ -1,0 +1,13 @@
+name = "Expression: Industry"
+filename = "expression_industry-1.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/52xTmoMt/versions/9mo0kuBA/expression_industry-1.1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "f58e0055911e0d309b8709070aa0d38240bb6573eb05d4c9d85e9832ac535c5f7f921dd25043e804c32be18bea5a67dab8fd457d50386940085297b7d8b18346"
+
+[update]
+[update.modrinth]
+mod-id = "52xTmoMt"
+version = "9mo0kuBA"

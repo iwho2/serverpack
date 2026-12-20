@@ -1,0 +1,13 @@
+name = "Cybernetics"
+filename = "createcybernetics-0.5.3-neoforge-1.21.1-HOTFIX.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9t7jysm4/versions/GcCJ5ioZ/createcybernetics-0.5.3-neoforge-1.21.1-HOTFIX.jar"
+hash-format = "sha512"
+hash = "08f15f716ee9e8a1df1a9fd57e6fbfa7e1dd546b85ed38ecea3f6b75c5390413323f05dec190666b71f19904695cdec0ab4aa882ab46899547f48d5ffdb5202c"
+
+[update]
+[update.modrinth]
+mod-id = "9t7jysm4"
+version = "GcCJ5ioZ"

@@ -1,0 +1,13 @@
+name = "Ice and Fire Community Delight"
+filename = "iceandfirecommunitydelight-neoforge-0.2.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/o7TPcHgR/versions/RoCpQZHK/iceandfirecommunitydelight-neoforge-0.2.6.jar"
+hash-format = "sha512"
+hash = "88db8c1ac499beebd6f6481bc9affacb1bff087b314e9b3b48f5d2d2b7e0fb74f6d6d8203030e65c082f03a1982dde70e4bec9daaebc1e21baaf888c456fa7fc"
+
+[update]
+[update.modrinth]
+mod-id = "o7TPcHgR"
+version = "RoCpQZHK"

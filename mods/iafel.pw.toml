@@ -1,0 +1,13 @@
+name = "IaF EffectsLib"
+filename = "iafel-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pfg3H4MO/versions/6aHkAJUg/iafel-neoforge-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "623f0178107a7e15f63209d2bed3bf7448889d36219116ffcf0d2bcef55c9e20dba8fbf23d6b821354b106d12ac44dadef249e254862b67816d2285e8f0b583e"
+
+[update]
+[update.modrinth]
+mod-id = "pfg3H4MO"
+version = "6aHkAJUg"

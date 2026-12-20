@@ -1,0 +1,13 @@
+name = "Drive-By-Sable"
+filename = "drivebysable-r2.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rrNGnYXg/versions/QmGw3pw6/drivebysable-r2.1.5.jar"
+hash-format = "sha512"
+hash = "fd8e0f50abf7c0926452c177d1e1f7e627cb08835f8f144f817f703e1945e926120d57a39a1b559482659f9139abfcb502ce1569ef5cdb3abfd4a616137d44cf"
+
+[update]
+[update.modrinth]
+mod-id = "rrNGnYXg"
+version = "QmGw3pw6"
