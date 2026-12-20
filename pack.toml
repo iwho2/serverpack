@@ -1,0 +1,13 @@
+name = "serverpack"
+author = "server"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5de3b8122b2d92e51736fd645de99e7be4a56c8bdcfd406472b4cfed06be01b0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
