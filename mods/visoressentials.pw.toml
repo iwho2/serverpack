@@ -1,0 +1,13 @@
+name = "VisorEssentials"
+filename = "VisorEssentials-0.6.1+mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R4fBkFEC/versions/jU8HgFcd/VisorEssentials-0.6.1%2Bmc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "10b84cc53a6086513ffc41cccff467dbb3752356d3c27e4bcf886c9a55f5f0dd8a1bc3173f2fff7c1b986c8ed1ef2d9cd90a8dd5d184832ca4128496de86d0da"
+
+[update]
+[update.modrinth]
+mod-id = "R4fBkFEC"
+version = "jU8HgFcd"

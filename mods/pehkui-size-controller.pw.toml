@@ -1,0 +1,13 @@
+name = "Pehkui Size Controller"
+filename = "size_controller-1.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "85800df48c31dcba5daf2b19c0539517cddcde5b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8029512
+project-id = 1468649
